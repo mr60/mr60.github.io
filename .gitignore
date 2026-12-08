@@ -17,3 +17,13 @@
 !images/profile.jpg
 !data/
 !data/swcp.js
+
+# Banner at the top of each page (compressed copies only, not the originals)
+!banner/
+!banner/banner.js
+!banner/banner.css
+!banner/media/
+!banner/media/7827.jpg
+!banner/media/8476.jpg
+!banner/media/3537.mp4
+!banner/media/9476.mp4

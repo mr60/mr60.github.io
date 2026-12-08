@@ -719,3 +719,66 @@ ol.bibliography li {
   #map { height: 60vh; }
   .trail-hero .hero-number { font-size: 2.6rem; }
 }
+
+/* ── RESEARCH PAGE: one block per career stage ── */
+.stage {
+  border-top: 1px solid var(--rule);
+  padding-top: 0.75rem;
+  margin-top: 2.25rem;
+}
+.stages .stage:first-child { margin-top: 0; }
+
+.stage-when {
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: #b7bdb8;
+  text-align: right;
+}
+
+article .stage h2 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--text);
+  margin: 0.2rem 0 0.1rem;
+}
+
+.stage-topic { color: var(--light-text); margin-bottom: 1rem; }
+
+.stage figure { margin: 0 0 1rem; }
+.stage figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--rule); }
+.stage figcaption { font-size: 0.85rem; color: var(--light-text); margin-top: 0.35rem; }
+
+/* Draft only: remove once real figures are in. */
+.figure-placeholder {
+  height: 180px;
+  border: 1px dashed #c9cec9;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b7bdb8;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.stage-talks { font-size: 0.92rem; color: var(--light-text); }
+
+.stage-links { margin-top: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.stage-links a {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border: 1px solid var(--text);
+  color: var(--text);
+  border-radius: 3px;
+  padding: 0.05rem 0.5rem;
+}
+.stage-links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+.stage-aside {
+  font-size: 0.92rem;
+  color: var(--light-text);
+  border-top: 1px solid var(--rule);
+  padding-top: 0.6rem;
+  margin-top: 2.25rem;
+}

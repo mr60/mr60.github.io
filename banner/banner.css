@@ -1,0 +1,5 @@
+:root{--banner-height:40vh}   /* change this one number to resize the banner on every page */
+.banner{position:relative;height:var(--banner-height);min-height:120px;overflow:hidden;background:var(--bg)}
+.banner canvas{display:block;width:100%;height:100%;opacity:0;transition:opacity 1.2s}
+.banner canvas.on{opacity:1}
+.banner video{position:absolute;width:1px;height:1px;opacity:0}
